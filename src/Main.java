@@ -80,11 +80,8 @@ public class Main {
     public static void printToDoList() {
         System.out.println();
         System.out.println("Ваш список дел: ");
-        Iterator<String> it = toDoList.iterator();
-        int i = 1;
-        while (it.hasNext()) {
-            System.out.println(i + ". " + it.next());
-            i++;
+        for (int i = 0; i < toDoList.size(); i++) {
+            System.out.println((i + 1) + ". " + toDoList.get(i));
         }
     }
 }
